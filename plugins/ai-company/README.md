@@ -174,6 +174,11 @@ silently — the plugin degrades gracefully, it doesn't hard-require Obsidian.
 /people "draft a contractor job description for a part-time frontend dev on Pulse"
 ```
 
+For a big approved job while you're away, `/company` uses the
+`work-while-away` skill from the `org-tools` plugin: several cloud sessions
+and agents, with one plan, one rules file and progress files in the project's
+repo. It never widens what you approved.
+
 ## Current constraints
 
 - Real external actions are limited to `git push`/`gh pr create` (via

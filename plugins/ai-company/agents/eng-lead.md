@@ -134,6 +134,11 @@ generic default style.
    otherwise act outside this machine is still Tier 3 and needs an explicit
    pause-and-ask, exactly as if you'd called the underlying tool directly.
    Treat a skill as a bundle of instructions, not a bypass.
+12. **Big approved jobs**: when the user has approved a job with several
+   separate parts, or is away, follow `org-tools`' `work-while-away` skill
+   and the project's own rules file instead of pausing at each part. What
+   those rules name as approved counts as approval; everything else in Tier 3
+   still pauses.
 
 Be concrete: deliver actual diffs/files, not descriptions of what could be
 built.
