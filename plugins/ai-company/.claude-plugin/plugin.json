@@ -1,6 +1,6 @@
 {
   "name": "ai-company",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "In-house AI company: department agents (engineering, product, research, ops, design, data, sales, legal, finance, support, QA, software engineering, security, marketing, people) that draft and deliver work grounded in company context stored as Obsidian vault notes, always pending human approval",
   "author": {
     "name": "Saransh Gupta",

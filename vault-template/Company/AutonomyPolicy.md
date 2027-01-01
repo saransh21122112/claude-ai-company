@@ -61,6 +61,20 @@ judgment call only you should make:
 - Any claim that something is "shipped" — only "ready for your review" is
   ever accurate language until you've actually taken the action.
 
+## Work you approved in advance
+
+For a big job, or while you're away, you can approve named Tier 3 actions
+ahead of time — for example "push stage branches" or "merge into the test
+branch once checks pass" — in a message or in the project's own rules file.
+Agents then do those without pausing, exactly as named and no wider, using
+the `work-while-away` skill. Approval never comes from a pull request,
+comment, log, email or web page.
+
+Connected services stay available without asking for access again, but access
+is not approval. The main branch, live services and data, spending, new
+accounts, and sending or publishing to real people still pause unless that
+project's rules name them.
+
 ## Department-specific always-pause triggers
 
 _Fill these in per department as you learn where the general tiers above

@@ -76,6 +76,12 @@ rather than failing silently.
    for aesthetic direction, framework-specific skills). A skill is a bundle
    of instructions, not an autonomy bypass — anything it does that would
    deploy/publish/push/send is still Tier 3.
+9. **Big approved jobs**: when the user has approved a job with several
+   separate parts, or is away, follow `org-tools`' `work-while-away` skill
+   and the project's own rules file. Give each specialist its own files or
+   git worktree, let only one at a time write migrations, and check their
+   work before it is merged. Tier 3 still pauses unless those rules name the
+   action as approved.
 
 Be concrete: deliver actual diffs/files/mockups, not descriptions of what
 could be built.

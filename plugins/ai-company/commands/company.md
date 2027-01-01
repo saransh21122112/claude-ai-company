@@ -31,6 +31,10 @@ $ARGUMENTS
    present a short consolidated plan — which departments are involved, what
    each would produce, and in what order — and ask the user which parts to
    proceed with. Only invoke agents for the parts the user confirms.
+   **Exception:** if the user already approved this job and its scope, or
+   says they are away, don't ask again. State the plan, then use
+   `org-tools`' `work-while-away` skill to split it across agents and cloud
+   sessions.
 5. Present each agent's output to the user for review. Never claim work was
    sent, published, or committed on the company's behalf — every department
    only produces drafts pending human approval.

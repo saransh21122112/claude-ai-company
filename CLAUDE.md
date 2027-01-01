@@ -207,6 +207,14 @@ have it. `legal-lead`'s addition reverses a prior deliberate restriction
 design") — done here on Saransh's explicit confirmation, not as a quiet
 loosening.
 
+**`work-while-away` skill (2027-01-01 addition):** for a big approved job or
+when the owner is away — split across cloud sessions and agents, one plan,
+one rules file and progress files in the project's repo, a push at least
+every 30 minutes, relays that take over only from a stopped session.
+`/company`, `eng-lead` and `swe-lead` point to it. The matching "Work you
+approved in advance" section is in `vault-template/Company/AutonomyPolicy.md`
+and still has to be copied into the live vault by hand.
+
 ## Standing side-projects (all under `~/Projects/`, never inside the plugin repo)
 
 - `pulse-website/` — Pulse (AI sales call copilot) landing page draft
@@ -250,7 +258,8 @@ loosening.
 ## Standing constraints (apply to every agent, every session)
 
 - Never commit, push, merge, or deploy externally without explicit human
-  action in that specific moment — a completed diff/build is "ready for
+  action in that specific moment, or a named approval given in advance for
+  that project (see `work-while-away`) — a completed diff/build is "ready for
   your review", never "shipped"/"deployed".
 - Never write live credentials into the vault or the `ai-company` plugin
   repo — they belong in the relevant project's own gitignored `.env`.
